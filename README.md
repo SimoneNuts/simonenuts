@@ -11,7 +11,7 @@ I’m a backend engineer at **Concept Reply**, in Italy. I work on cloud service
 
 I use AI agents every day, and I care about how a team gets the speed without losing the quality. When I’m not at the keyboard, I’m probably at the drums.
 
-**[Visit my site](https://simonenuts.github.io/)**: there you can take the portrait down yourself.
+**[Visit my site](https://simonenuts.github.io/)**: there you can poke the portrait yourself.
 
 ### Things I made
 
