@@ -1,52 +1,41 @@
-<h1 align="center">Simone Le Noci</h1>
+<a href="https://simonenuts.github.io/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="banner-still.png">
+    <img src="banner.webp" width="100%" alt="Simone Le Noci, backend engineer. An illustrated portrait made of dots falls apart, a photo steps in, then the drawing comes back.">
+  </picture>
+</a>
 
-<p align="center">
-Cloud Developer • Microservices • Distributed Systems
-</p>
+### Hi, I’m Simone
 
-<p align="center">
-Currently at <b>Concept Engineering Reply</b> <br>
-Previously at <b>IBM</b>
-</p>
+I’m a backend engineer at **Concept Reply**, in Italy. I work on cloud services for cars and robot fleets. Before that, at **IBM**, I worked on Italy’s national electronic health record.
 
----
+I use AI agents every day, and I care about how a team gets the speed without losing the quality. When I’m not at the keyboard, I’m probably at the drums.
 
-## About
+**[Visit my site](https://simonenuts.github.io/)**: there you can take the portrait down yourself.
 
-I’m a cloud developer focused on building scalable systems and clean architectures.
+### Things I made
 
-My work revolves around microservices, APIs, and cloud-native infrastructure.  
-Outside of work, I enjoy building side projects and exploring new ideas at the intersection of technology, design, and digital products.
+<table>
+  <tr>
+    <td width="50%"><a href="https://simonenuts.github.io/cozymix/"><img src="cozymix.png" alt="CozyMix, ambient sounds for focus, rest and sleep"></a></td>
+    <td width="50%"><a href="https://enricolenoci.com"><img src="enrico.png" alt="Enrico Le Noci, a website for a jazz guitarist"></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/SimoneNuts/cozymix">CozyMix</a></b><br>An ambient sound mixer that works offline. No account, no ads, no tracking. Next.js, TypeScript, Web Audio.</td>
+    <td valign="top"><b><a href="https://enricolenoci.com">enricolenoci.com</a></b><br>The new album, videos, reviews and press kit of my brother, who plays jazz guitar in New York.</td>
+  </tr>
+</table>
 
-Based in Italy 🇮🇹
+- **[OpenAPI to PDF](https://github.com/SimoneNuts/YamlPDFToolkit)** turns a folder of OpenAPI files into PDFs you can read and share.
+- **[Open-RMF backend docs](https://github.com/SimoneNuts/open-rmf-backend-unofficial-docs)** explain, in Italian, the backend of an open source framework for robot fleets.
+- **[Monitoring issue classifiers](https://github.com/collab-uniba/Monitoring_Issue_Report_Classifiers)** is the research behind my thesis: how to notice when a machine learning model gets worse over time.
 
----
+### What I work with
 
-## Tech Stack
+**Backend:** Java, Spring, Quarkus, TypeScript, Node.js, Python<br>
+**Cloud and data:** AWS, Azure, Docker, Terraform, Kafka, PostgreSQL, MongoDB, MySQL<br>
+**Every day:** AI agents, Claude
 
-<p align="center">
+### Say hello
 
-<img src="https://skillicons.dev/icons?i=java,ts,nodejs,python,spring,aws,docker,terraform,kafka,postgres,mongodb,mysql,git" />
-
-</p>
-
----
-
-## Interests
-
-- Cloud architecture
-- Artificial Intelligence
-- Scalable systems
-- Digital products
-- Software craftsmanship
-
----
-
-## Connect
-
-<p align="center">
-
-<a href="https://github.com/SimoneNuts">GitHub</a> •
-<a href="https://www.linkedin.com/in/simone-le-noci">LinkedIn</a>
-
-</p>
+[simone.le.noci.it@gmail.com](mailto:simone.le.noci.it@gmail.com) or [LinkedIn](https://www.linkedin.com/in/simone-le-noci/)
