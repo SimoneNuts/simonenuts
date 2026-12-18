@@ -20,7 +20,7 @@ I use AI agents every day, and I care about how a team gets the speed without lo
     <td colspan="2"><a href="https://simonenuts.github.io/meanwhile-islands/"><img src="islands.png" width="100%" alt="Meanwhile Islands, a tiny world that goes on without you"></a></td>
   </tr>
   <tr>
-    <td colspan="2" valign="top"><b><a href="https://github.com/SimoneNuts/meanwhile-islands">Meanwhile Islands</a></b><br>A tiny world that goes on without you: from fish to villages, the same moment for everyone, and you can only watch. Plain JavaScript, no server. It began as bare rock on 17 December 2026; the picture is from a test run.</td>
+    <td colspan="2" valign="top"><b><a href="https://github.com/SimoneNuts/meanwhile-islands">Meanwhile Islands</a></b><br>A tiny world that goes on without you: from fish to villages, the same moment for everyone, and you can only watch. Plain JavaScript, no server.</td>
   </tr>
   <tr>
     <td width="50%"><a href="https://simonenuts.github.io/cozymix/"><img src="cozymix.png" alt="CozyMix, ambient sounds for focus, rest and sleep"></a></td>
